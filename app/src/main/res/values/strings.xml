@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">iOS Launcher</string>
+    <string name="search_apps">Search</string>
+    <string name="control_center">Control Center</string>
+    <string name="today_view">Today View</string>
+</resources>

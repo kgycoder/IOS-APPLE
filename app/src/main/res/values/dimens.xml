@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- iOS Grid -->
+    <dimen name="icon_size">60dp</dimen>
+    <dimen name="icon_corner_radius">14dp</dimen>
+    <dimen name="icon_label_size">10sp</dimen>
+    <dimen name="grid_column_count">4</dimen>
+
+    <!-- Dock -->
+    <dimen name="dock_height">90dp</dimen>
+    <dimen name="dock_icon_size">56dp</dimen>
+    <dimen name="dock_corner_radius">28dp</dimen>
+    <dimen name="dock_margin_bottom">20dp</dimen>
+
+    <!-- Glassmorphism -->
+    <dimen name="glass_blur_radius">25dp</dimen>
+    <dimen name="glass_corner_radius">22dp</dimen>
+
+    <!-- Control Center -->
+    <dimen name="cc_module_corner">20dp</dimen>
+    <dimen name="cc_module_size">90dp</dimen>
+
+    <!-- Widget -->
+    <dimen name="widget_corner_radius">22dp</dimen>
+
+    <!-- Status Bar -->
+    <dimen name="status_bar_height">44dp</dimen>
+</resources>

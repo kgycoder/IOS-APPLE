@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- iOS System Colors -->
+    <color name="ios_blue">#007AFF</color>
+    <color name="ios_green">#34C759</color>
+    <color name="ios_red">#FF3B30</color>
+    <color name="ios_orange">#FF9500</color>
+    <color name="ios_yellow">#FFCC00</color>
+    <color name="ios_purple">#AF52DE</color>
+    <color name="ios_pink">#FF2D55</color>
+    <color name="ios_teal">#5AC8FA</color>
+
+    <!-- Glassmorphism Colors -->
+    <color name="glass_white">#80FFFFFF</color>
+    <color name="glass_white_light">#40FFFFFF</color>
+    <color name="glass_dark">#60000000</color>
+    <color name="glass_border">#30FFFFFF</color>
+    <color name="glass_bg_dark">#801C1C1E</color>
+
+    <!-- iOS Label Colors -->
+    <color name="ios_label_primary">#FFFFFFFF</color>
+    <color name="ios_label_secondary">#99FFFFFF</color>
+    <color name="ios_label_tertiary">#60FFFFFF</color>
+
+    <!-- Dock -->
+    <color name="dock_bg">#50FFFFFF</color>
+
+    <!-- Control Center -->
+    <color name="cc_module_bg">#553C3C3E</color>
+    <color name="cc_module_active">#007AFF</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+</resources>
